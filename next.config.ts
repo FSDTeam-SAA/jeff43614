@@ -1,7 +1,13 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  poweredByHeader: false,
+  async redirects() {
+    return [
+      // Old WordPress URL
+      { source: "/contact-us", destination: "/contact", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

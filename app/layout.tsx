@@ -17,6 +17,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://lineituptoledo.com"),
   verification: {
     google: "a24Hb1ydlgKcqhUL4xkeLdDuEVpsAjkp1BHwZmeJGVQ",
   },

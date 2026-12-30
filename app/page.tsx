@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://lineituptoledo.com/wp-content/uploads/2023/10/Line-it-up-Toledo-Logo.png",
+        url: "https://lineituptoledo.com/images/logo.png",
       },
     ],
   },
@@ -32,7 +32,7 @@ export default function Home() {
     "@type": "LocalBusiness",
     name: "Line It Up Toledo",
     image:
-      "https://lineituptoledo.com/wp-content/uploads/2023/10/Line-it-up-Toledo-Logo.png",
+      "https://lineituptoledo.com/images/logo.png",
     "@id": "https://lineituptoledo.com",
     url: "https://lineituptoledo.com",
     telephone: "+1-419-351-4089",

@@ -25,7 +25,7 @@ export default function ContactPage() {
       "@type": "LocalBusiness",
       name: "Line It Up Line Striping, LLC",
       image:
-        "https://lineituptoledo.com/wp-content/uploads/2023/10/Line-it-up-Toledo-Logo.png",
+        "https://lineituptoledo.com/images/logo.png",
       telephone: "+1-419-381-7083",
       email: "workingbuckeye@gmail.com",
       url: "https://lineituptoledo.com/contact",
